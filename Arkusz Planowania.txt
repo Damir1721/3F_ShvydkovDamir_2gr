@@ -21,15 +21,15 @@ z14 done
 z15 done
 z16 done
 z17 dodom
-z18 
-z19 
+z18 done
+z19 done
 
-z20 
-z21  
+z20 done
+z21 done
 
-z22 
-z23 
-z24 
+z22 done
+z23 done
+z24 done
 z25 
 (6.11.2026)
 
